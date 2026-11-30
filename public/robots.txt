@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# The atelier has not published a public domain yet.
+# Add a Sitemap line here once the production address is confirmed.
