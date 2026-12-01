@@ -1,77 +1,42 @@
-import { motion, useReducedMotion } from 'framer-motion'
-import { brand } from '@/data/brand.ts'
+import { useRef } from 'react'
+import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion'
 import { frames } from '@/data/images.ts'
 import { paths } from '@/routes/paths.ts'
-import { ImageReveal } from '@/components/ui/ImageReveal.tsx'
 import { PrimaryButton } from '@/components/ui/PrimaryButton.tsx'
 import { SecondaryButton } from '@/components/ui/SecondaryButton.tsx'
 
 export function HeroSection() {
   const reduce = useReducedMotion()
+  const section = useRef<HTMLElement>(null)
+  const { scrollYProgress } = useScroll({ target: section, offset: ['start start', 'end start'] })
+  const drift = useTransform(scrollYProgress, [0, 1], ['0%', '-7%'])
   const frame = frames.hero
 
   return (
-    <section className="bg-ivory lg:-mt-20">
-      <div className="flex min-h-[calc(100svh-4.5rem)] flex-col lg:grid lg:min-h-svh lg:grid-cols-12">
-        <ImageReveal className="relative min-h-[42svh] flex-1 lg:col-span-7 lg:min-h-svh">
-          <img
-            src={frame.src}
-            alt={frame.alt}
-            width={1600}
-            height={2000}
-            sizes="(min-width: 1024px) 58vw, 100vw"
-            decoding="async"
-            fetchPriority="high"
-            style={{
-              ['--hero-focus' as string]: frame.position,
-              ['--hero-focus-lg' as string]: frame.positionLarge ?? frame.position,
-            }}
-            className="absolute inset-0 h-full w-full object-cover [object-position:var(--hero-focus)] lg:[object-position:var(--hero-focus-lg)]"
-          />
-        </ImageReveal>
-
-        <div className="flex flex-col justify-end px-5 py-8 sm:px-8 lg:col-span-5 lg:justify-center lg:px-12 lg:py-28 xl:px-16">
-          <motion.div
-            initial={reduce ? false : { opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: reduce ? 0 : 0.12, ease: [0.22, 1, 0.36, 1] }}
-          >
-            <p className="font-sans text-[0.72rem] tracking-[0.22em] text-wine">
-              {brand.home.kicker}
-            </p>
-            <h1 className="mt-4 max-w-[12ch] font-display text-[2.7rem] leading-[0.92] font-medium tracking-[-0.02em] text-espresso sm:text-5xl lg:text-[4.25rem]">
-              {brand.home.title}
-            </h1>
-            <p className="mt-5 max-w-sm font-sans text-base leading-relaxed text-espresso/75">
-              {brand.home.lead}
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <PrimaryButton to={paths.collections}>Explore Collections</PrimaryButton>
-              <SecondaryButton to={paths.ourStory}>Discover Our Story</SecondaryButton>
+    <section ref={section} className="atelier-hero relative isolate overflow-hidden">
+      <div className="atelier-hero-grid mx-auto grid max-w-[100rem] items-center gap-8 px-5 py-10 sm:px-10 lg:grid-cols-[1fr_1.05fr] lg:gap-16 lg:px-16 lg:py-14">
+        <motion.div initial={reduce ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: reduce ? 0 : 0.8 }} className="relative z-10 order-2 py-4 lg:order-1 lg:py-16">
+          <p className="atelier-kicker">THE HOUSE OF GANAVI <span aria-hidden="true"> · </span> EST. 2023</p>
+          <h1 className="atelier-hero-title mt-6 font-display font-medium text-wine">An art called <em className="block font-normal">individuality.</em></h1>
+          <div className="atelier-rule my-7" aria-hidden="true"><span>✧</span></div>
+          <p className="max-w-md text-base leading-relaxed text-espresso/80 md:text-lg">Designer blouses, bridal creations and thoughtful handwork. Inspired by you, shaped by skilled hands, made to be yours.</p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <PrimaryButton to={paths.collections}>Discover the collections</PrimaryButton>
+            <SecondaryButton to={paths.enquiry}>Begin a consultation</SecondaryButton>
+          </div>
+          <a href="#craft-story" className="mt-10 inline-flex min-h-11 items-center gap-3 text-xs tracking-[0.16em] text-wine uppercase"><span aria-hidden="true">↓</span> Discover the craft</a>
+        </motion.div>
+        <motion.div initial={reduce ? false : { opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: reduce ? 0 : 1 }} className="order-1 min-w-0 lg:order-2">
+          <div className="atelier-arch-frame">
+            <div className="atelier-arch relative overflow-hidden">
+              <motion.img src={frame.src} alt={frame.alt} width={1200} height={1500} fetchPriority="high" decoding="async" style={{ y: reduce ? 0 : drift, objectPosition: frame.position }} className="absolute inset-x-0 top-0 h-[110%] w-full object-cover" />
             </div>
-            <ScrollCue />
-          </motion.div>
-        </div>
+            <span className="atelier-arch-seal" aria-hidden="true">✧</span>
+          </div>
+          <p className="mt-4 text-center text-xs text-espresso/70">{frame.placeholder ? 'Editorial reference image · not Ganavi work' : 'From the Ganavi atelier'}</p>
+        </motion.div>
       </div>
+      <div className="atelier-hero-strip"><span>DESIGNER BLOUSES</span><span aria-hidden="true">✧</span><span>BRIDAL</span><span aria-hidden="true">✧</span><span>HANDWORK & TAILORING</span></div>
     </section>
-  )
-}
-
-function ScrollCue() {
-  const reduce = useReducedMotion()
-
-  return (
-    <div className="mt-12 hidden items-center gap-3 lg:flex" aria-hidden="true">
-      <span className="font-sans text-xs tracking-[0.22em] text-espresso/70">SCROLL</span>
-      {reduce ? (
-        <span className="h-px w-10 bg-espresso/40" />
-      ) : (
-        <motion.span
-          className="h-px w-10 origin-left bg-espresso/40"
-          animate={{ scaleX: [0.35, 1, 0.35] }}
-          transition={{ duration: 2.4, repeat: Infinity, ease: 'easeInOut' }}
-        />
-      )}
-    </div>
   )
 }

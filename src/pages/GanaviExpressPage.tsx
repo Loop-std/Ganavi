@@ -9,7 +9,7 @@ import { useDocumentTitle } from '@/hooks/useDocumentTitle.ts'
 const steps = [
   {
     title: 'Write',
-    text: 'Send an enquiry with the blouse, the occasion and the date you have in mind.',
+    text: 'Prepare an enquiry with the blouse, the occasion and the date you have in mind. The current prototype keeps it on your device.',
   },
   {
     title: 'Show the idea',
@@ -43,7 +43,7 @@ export function GanaviExpressPage() {
     <Container as="section" className="py-16 md:py-24 lg:py-28">
       <Reveal className="grid items-end gap-8 lg:grid-cols-12">
         <div className="lg:col-span-7">
-          <p className="font-sans text-sm tracking-[0.16em] text-wine">GANAVI EXPRESS</p>
+          <p className="atelier-kicker">GANAVI EXPRESS / PRIORITY TAILORING CONCEPT</p>
           <h1 className="display-title mt-4 text-espresso">
             Exceptional craftsmanship. Considered timelines.
           </h1>
@@ -74,7 +74,7 @@ export function GanaviExpressPage() {
           </ol>
         </div>
         <div className="lg:col-span-5">
-          <FrameStill frame={frames.express} className="aspect-[4/5]" />
+          <div className="atelier-arch-secondary overflow-hidden"><FrameStill frame={frames.express} className="aspect-[4/5]" /></div><p className="mt-3 text-xs text-espresso/70">Craft reference photograph, not Ganavi's workshop.</p>
         </div>
       </div>
 
@@ -104,7 +104,7 @@ export function GanaviExpressPage() {
             ))}
           </ul>
           <div className="mt-10">
-            <PrimaryButton to={paths.enquiry}>Enquire about Ganavi Express</PrimaryButton>
+            <PrimaryButton to={`${paths.enquiry}?garment=express`}>Prepare an Express enquiry</PrimaryButton>
           </div>
         </div>
       </div>

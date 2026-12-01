@@ -1,4 +1,5 @@
 import { useSearchParams } from 'react-router-dom'
+import { garmentOptions } from '@/components/forms/enquirySchema.ts'
 import { EnquiryForm } from '@/components/forms/EnquiryForm.tsx'
 import { Container } from '@/components/layout/Container.tsx'
 import { getDesign } from '@/data/archive.ts'
@@ -8,6 +9,7 @@ export function CustomEnquiryPage() {
   const [params] = useSearchParams()
   const requested = params.get('reference') ?? ''
   const design = getDesign(requested)
+  const garment = garmentOptions.find((option) => option.value === params.get('garment'))?.value ?? ''
 
   useDocumentTitle(
     'Custom enquiry — GANAVI',
@@ -37,7 +39,10 @@ export function CustomEnquiryPage() {
           ) : null}
         </div>
         <div className="lg:col-span-6 lg:col-start-7">
-          <EnquiryForm key={design?.code ?? 'new'} reference={design?.code ?? ''} />
+          <div className="atelier-filter-panel border border-gold/35 p-5 md:p-9">
+            <p className="atelier-kicker mb-6">YOUR DESIGN BRIEF / PRIVATE PREVIEW</p>
+            <EnquiryForm key={`${design?.code ?? 'new'}-${garment}`} reference={design?.code ?? ''} garment={garment} />
+          </div>
         </div>
       </div>
     </Container>

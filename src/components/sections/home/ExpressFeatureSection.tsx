@@ -21,7 +21,7 @@ export function ExpressFeatureSection() {
             the stitch does not. Timing is discussed once the cloth and the design are known.
           </p>
           <div className="mt-8">
-            <PrimaryButton to={paths.express}>Explore Ganavi Express</PrimaryButton>
+            <PrimaryButton to={paths.express} className="atelier-light-button">Explore Ganavi Express</PrimaryButton>
           </div>
         </div>
         <ImageReveal className="relative min-h-[28rem] lg:col-span-6 lg:min-h-full">

@@ -47,13 +47,10 @@ export function BridalPage() {
 
   return (
     <>
-      <ImageReveal>
-        <FrameStill frame={frames.bridalFeature} priority className="h-[78vh] min-h-[28rem]" />
-      </ImageReveal>
-      <Container as="section" className="py-16 md:py-24">
+      <Container as="section" className="py-12 md:py-20">
         <Reveal className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
-            <p className="font-sans text-sm tracking-[0.16em] text-wine">BRIDAL</p>
+            <p className="atelier-kicker">THE BRIDAL LOUNGE</p>
             <h1 className="display-title mt-4 text-espresso">
               Made for your most meaningful moments.
             </h1>
@@ -63,6 +60,10 @@ export function BridalPage() {
             celebration and individuality.
           </p>
         </Reveal>
+        <div className="mt-10 grid items-center gap-8 md:grid-cols-[1fr_1.3fr]">
+          <div className="atelier-arch-secondary overflow-hidden"><ImageReveal><FrameStill frame={frames.bridalFeature} priority className="aspect-[4/5]" /></ImageReveal></div>
+          <div className="border-y border-gold/40 py-10 md:px-10"><p className="atelier-kicker">A PERSONAL CONSULTATION</p><h2 className="mt-4 font-display text-4xl text-wine md:text-6xl">Your celebration. Your silhouette.</h2><p className="mt-5 text-espresso/80">Bring your wedding inspiration, fabric and preferences. Discuss each detail before the design and delivery date are agreed.</p><div className="mt-7"><PrimaryButton to={`${paths.enquiry}?garment=bridal`}>Prepare a bridal enquiry</PrimaryButton></div><p className="mt-5 text-xs text-espresso/70">Editorial reference imagery; not Ganavi commissions.</p></div>
+        </div>
       </Container>
 
       <section className="border-t border-espresso/10">
@@ -128,7 +129,7 @@ export function BridalPage() {
             ))}
           </ol>
           <div className="mt-12">
-            <PrimaryButton to={paths.enquiry}>Begin a bridal enquiry</PrimaryButton>
+            <PrimaryButton to={`${paths.enquiry}?garment=bridal`}>Begin a bridal enquiry</PrimaryButton>
           </div>
         </Reveal>
       </Container>

@@ -76,3 +76,66 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* House of Ganavi — editorial design system. No new dependencies. */
+:root {
+  --color-ivory: #f8f2e9;
+  --color-wine: #682638;
+  --color-wine-ink: #491724;
+  --color-gold: #b29261;
+  --color-espresso: #30231f;
+}
+.atelier-masthead, .atelier-preview-note {
+  text-align: center;
+  padding: .42rem .8rem;
+  font-size: .66rem;
+  line-height: 1.4;
+}
+.atelier-masthead { background: var(--color-wine-ink); color: #f5e5cc; letter-spacing: .17em; }
+.atelier-masthead span { margin: 0 .55rem; }
+.atelier-preview-note { background: #eee2d2; color: #5b3e32; }
+.atelier-wordmark { text-align: center; }
+.atelier-wordmark > span:last-child { letter-spacing: .16em; text-transform: uppercase; font-size: .57rem; }
+.atelier-kicker { font-family: var(--font-sans); font-size: .7rem; font-weight: 600; letter-spacing: .16em; line-height: 1.6; color: var(--color-wine); }
+.atelier-kicker-light { color: #f0d9af; }
+.atelier-hero { background: #f8f2e9; }
+.atelier-hero-grid { min-height: min(720px, 85svh); }
+.atelier-hero-title { font-size: clamp(3.6rem, 7vw, 7.6rem); line-height: .84; letter-spacing: -.045em; }
+.atelier-rule { display: flex; align-items: center; gap: .7rem; color: #947044; }
+.atelier-rule::before, .atelier-rule::after { content: ''; width: 4rem; height: 1px; background: currentColor; opacity: .65; }
+.atelier-arch-frame { position: relative; width: min(100%, 490px); padding: 9px; margin-inline: auto; border: 1px solid #b29261; border-radius: 50% 50% 2px 2px / 36% 36% 2px 2px; }
+.atelier-arch { aspect-ratio: 4 / 5; border-radius: 50% 50% 0 0 / 36% 36% 0 0; background: #e7d5be; }
+.atelier-arch-seal { position: absolute; bottom: 1rem; right: -.4rem; display: grid; place-items: center; width: 3.6rem; height: 3.6rem; border-radius: 50%; background: #682638; border: 1px solid #b29261; color: #f8f2e9; font-family: var(--font-display); font-size: 2rem; }
+.atelier-hero-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .55rem 2rem; padding: 1rem; border-block: 1px solid #b2926170; color: #682638; font-size: .66rem; letter-spacing: .13em; }
+.atelier-intro, .atelier-inspiration, .atelier-filter-panel { background: #f1e7d8; }
+.atelier-arch-secondary { border-radius: 50% 50% 0 0 / 26% 26% 0 0; border: 1px solid #b2926175; }
+.atelier-collection-image.atelier-arch-secondary > div,
+.atelier-collection-image.atelier-arch-secondary figure { border-radius: inherit; }
+.atelier-collection-image { border: 1px solid #b2926150; padding: 5px; background: #fcf8f1; }
+.atelier-craft-image { border: 1px solid #d1b68b; padding: 5px; }
+.atelier-light-button { background: #f8f2e9 !important; color: #682638 !important; border: 1px solid #d1b68b !important; }
+.atelier-light-button:hover { background: #ecd9bd !important; }
+.atelier-light-button:focus-visible, .atelier-footer :focus-visible { outline-color: #f8f2e9; }
+.atelier-footer { background: #491724; color: #f8f2e9; }
+.atelier-footer p, .atelier-footer a, .atelier-footer li span { color: #f4e6d6; }
+.atelier-footer a:hover { color: #fff; }
+.atelier-footer a { text-decoration-color: #e7cda477; }
+.atelier-footer .atelier-kicker-light { color: #e8cda1; }
+.atelier-footer .border-espresso\/10 { border-color: #b2926155; }
+@media (max-width: 1023px) {
+  .atelier-hero-grid { min-height: auto; }
+  .atelier-arch-frame { width: min(88%, 350px); }
+  .atelier-hero-title { font-size: clamp(3.3rem, 10vw, 5.5rem); }
+  .atelier-hero-strip { gap: .5rem .8rem; font-size: .59rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .atelier-hero img { transform: none !important; }
+}
+.atelier-hero-title { overflow-wrap: anywhere; }
+.atelier-hero-grid > * { min-width: 0; }
+.atelier-filter-panel input:focus-visible, .atelier-filter-panel select:focus-visible, .atelier-filter-panel textarea:focus-visible { outline: 1px solid var(--color-wine); outline-offset: 2px; }
+@media (max-width: 420px) {
+  .atelier-hero-title { font-size: clamp(2.7rem, 12vw, 3.7rem); }
+  .atelier-hero-grid a { white-space: normal; }
+  .atelier-masthead { letter-spacing: .1em; }
+}

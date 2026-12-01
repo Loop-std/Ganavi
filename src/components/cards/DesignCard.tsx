@@ -39,7 +39,7 @@ export function DesignCard({
         to={href}
         className="block focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-wine"
       >
-        <div className="overflow-hidden">
+        <div className="atelier-collection-image overflow-hidden">
           <div className="motion-safe:transition-transform motion-safe:duration-700 motion-safe:ease-out motion-safe:group-hover:scale-[1.03]">
             <EditorialImage
               src={image}
@@ -63,7 +63,7 @@ export function DesignCard({
           {description ? (
             <p className="mt-3 line-clamp-3 font-sans text-sm leading-relaxed text-espresso/70">{description}</p>
           ) : null}
-          <p className="mt-4 font-sans text-sm tracking-[0.08em] text-wine uppercase">View design</p>
+          <p className="mt-4 font-sans text-sm tracking-[0.08em] text-wine uppercase">Explore study <span aria-hidden="true">↗</span></p>
         </div>
       </Link>
     </article>

@@ -25,8 +25,8 @@ export function WhatsAppButton({
 
   if (!href) {
     return (
-      <Link to={paths.enquiry} className={classes} aria-label="WhatsApp enquiry">
-        {content}
+      <Link to={paths.enquiry} className={classes}>
+        Consultation preview
       </Link>
     )
   }

@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import { NavLink } from 'react-router-dom'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { X } from 'lucide-react'
+import { brandEmblem } from '@/data/images.ts'
 import { primaryNav } from '@/data/navigation.ts'
 import { paths } from '@/routes/paths.ts'
 import { useFocusTrap } from '@/hooks/useFocusTrap.ts'
@@ -57,9 +58,18 @@ export function MobileNavigation({ open, onClose }: Props) {
           transition={{ duration: reduce ? 0 : 0.28, ease: [0.22, 1, 0.36, 1] }}
         >
           <div className="flex h-[4.5rem] items-center justify-between px-5 sm:px-8">
-            <p className="font-display text-[1.65rem] leading-none tracking-[0.16em] text-espresso">
-              GANAVI
-            </p>
+            <div className="flex items-center gap-3">
+              <img
+                src={brandEmblem}
+                alt=""
+                width={440}
+                height={493}
+                className="h-12 w-auto rounded-sm border border-gold/50 object-contain"
+              />
+              <p className="font-display text-[1.65rem] leading-none tracking-[0.16em] text-espresso">
+                GANAVI
+              </p>
+            </div>
             <button
               ref={closeRef}
               type="button"

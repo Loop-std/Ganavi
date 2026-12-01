@@ -11,6 +11,7 @@ import { SecondaryButton } from '@/components/ui/SecondaryButton.tsx'
 
 type Props = {
   reference?: string
+  garment?: string
 }
 
 function attachedName(value: unknown) {
@@ -19,7 +20,7 @@ function attachedName(value: unknown) {
   return list.length > 0 ? list[0].name : null
 }
 
-export function EnquiryForm({ reference = '' }: Props) {
+export function EnquiryForm({ reference = '', garment = '' }: Props) {
   const [ready, setReady] = useState(false)
   const noteRef = useRef<HTMLDivElement>(null)
   const form = useForm<EnquiryValues>({
@@ -28,7 +29,7 @@ export function EnquiryForm({ reference = '' }: Props) {
       name: '',
       phone: '',
       email: '',
-      garment: '',
+      garment,
       occasion: '',
       preferredDate: '',
       reference,
@@ -39,18 +40,26 @@ export function EnquiryForm({ reference = '' }: Props) {
 
   useEffect(() => {
     if (!ready) return
+    noteRef.current?.focus({ preventScroll: true })
     noteRef.current?.scrollIntoView({ block: 'start' })
   }, [ready])
 
   if (ready) {
-    const savedName = attachedName(form.getValues('inspiration'))
+    const values = form.getValues()
+    const savedName = attachedName(values.inspiration)
     return (
-      <div ref={noteRef} className="scroll-mt-28 border-t border-espresso/15 pt-8">
+      <div ref={noteRef} tabIndex={-1} className="scroll-mt-32 border-t border-espresso/15 pt-8">
         <p className="font-display text-4xl leading-none text-espresso">The note is ready.</p>
         <p className="mt-5 max-w-md font-sans text-base leading-relaxed text-espresso/75">
           Nothing has been sent. This form stays in the browser until the atelier desk is
           connected. Measurements were not part of the note.
         </p>
+        <dl className="mt-7 grid gap-3 border-y border-gold/40 py-5 text-sm">
+          <div><dt className="atelier-kicker">Garment</dt><dd>{garmentOptions.find((option) => option.value === values.garment)?.label ?? values.garment}</dd></div>
+          <div><dt className="atelier-kicker">Preferred date (not confirmed)</dt><dd>{values.preferredDate}</dd></div>
+          {values.reference && <div><dt className="atelier-kicker">Design reference</dt><dd>{values.reference}</dd></div>}
+          <div><dt className="atelier-kicker">Your brief</dt><dd className="whitespace-pre-wrap break-words">{values.message}</dd></div>
+        </dl>
         {savedName ? (
           <p className="mt-4 max-w-md font-sans text-sm leading-relaxed text-espresso/70">
             The image “{savedName}” remains on this device. It has not been uploaded.
@@ -64,7 +73,7 @@ export function EnquiryForm({ reference = '' }: Props) {
               setReady(false)
             }}
           >
-            Write another note
+            Start a new note
           </SecondaryButton>
         </div>
       </div>

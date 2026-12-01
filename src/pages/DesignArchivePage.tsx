@@ -49,13 +49,13 @@ export function DesignArchivePage() {
         something uniquely yours.
       </p>
       <p className="mt-4 max-w-xl font-sans text-sm leading-relaxed text-wine">
-        GNV-001 to GNV-040 are illustrative references and stand-in photographs. They are not
+        GNV-001 to GNV-040 are illustrative design briefs. Photos show visual inspiration, not the exact listed specifications. They are not
         verified Ganavi garments, prices or available stock.
       </p>
 
-      <div className="mt-10 border-t border-espresso/15 pt-8">
+      <div className="atelier-filter-panel mt-10 border border-gold/35 p-5 md:p-8">
         <label htmlFor="archive-search" className="font-sans text-sm text-espresso/70">
-          Search the archive
+          Search by design detail or reference
         </label>
         <input
           id="archive-search"
@@ -122,7 +122,7 @@ export function DesignArchivePage() {
         </div>
       </div>
 
-      <p className="mt-10 font-sans text-sm text-espresso/60" aria-live="polite">
+      <p className="mt-10 border-b border-gold/30 pb-4 font-sans text-sm text-espresso/75" aria-live="polite">
         {results.length} {results.length === 1 ? 'study' : 'studies'}
       </p>
 

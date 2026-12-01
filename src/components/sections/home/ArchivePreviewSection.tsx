@@ -20,9 +20,10 @@ export function ArchivePreviewSection() {
     <section className="border-t border-espresso/10">
       <Container className="py-20 md:py-28 lg:py-32">
         <Reveal>
+          <p className="atelier-kicker mb-5">THE DESIGN VAULT / INSPIRATION LIBRARY</p>
           <SectionHeading
             layout="split"
-            title="A library of possibilities."
+            title="Find the details that feel like you."
             description="Discover details, silhouettes and ideas that inspire your next bespoke creation."
           />
           <p className="mt-6 max-w-xl font-sans text-sm leading-relaxed text-wine">
