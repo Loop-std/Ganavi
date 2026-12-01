@@ -16,7 +16,7 @@ export function BridalFeatureSection() {
           <div className="order-2 lg:order-1 lg:col-span-4 lg:col-start-1">
             <p className="font-sans text-sm text-wine">The Bridal Edit</p>
             <h2 className="mt-4 max-w-[12ch] font-display text-5xl leading-[0.95] font-medium tracking-[-0.02em] text-espresso md:text-6xl">
-              For the moments that stay forever.
+              For the day you will always remember.
             </h2>
             <p className="mt-6 max-w-sm font-sans text-base leading-relaxed text-espresso/75">
               Thoughtfully crafted bridal and wedding creations, shaped around your style,

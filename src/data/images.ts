@@ -1,7 +1,7 @@
 /**
  * The only place photograph files are imported.
  *
- * PLACEHOLDER: every entry below is a Wikimedia stand-in, not Ganavi
+ * PLACEHOLDER: every entry below is an illustrative editorial reference, not Ganavi
  * customer work, a named artisan, or a completed commission. Credits are
  * in src/assets/images/editorial/credits.json.
  *
@@ -14,25 +14,28 @@
  * While it is null, the header keeps the typed GANAVI wordmark.
  */
 
-import ahir from '@/assets/images/collections/ahir-embroidery.jpg'
-import assamSilk from '@/assets/images/collections/assam-silk.jpg'
-import ghagra from '@/assets/images/collections/ghagra-museum.jpg'
-import phulkari from '@/assets/images/collections/phulkari.jpg'
-import varanasi from '@/assets/images/collections/varanasi-sari.jpg'
-import bridalDelhi from '@/assets/images/bridal/bridal-delhi.jpg'
-import lehenga from '@/assets/images/bridal/hero-lehenga.jpg'
-import gurjar from '@/assets/images/archive/gurjar-embroidery.jpg'
-import kanthaAntique from '@/assets/images/archive/kantha-antique.jpg'
-import kanthaBengal from '@/assets/images/archive/kantha-bengal.jpg'
-import kanthaCover from '@/assets/images/archive/kantha-cover.jpg'
-import loom from '@/assets/images/craftsmanship/kanchi-loom.jpg'
-import shawl from '@/assets/images/craftsmanship/shawl-embroidery.jpg'
-import zardozi from '@/assets/images/craftsmanship/zardozi.jpg'
-import zardoziCloth from '@/assets/images/artisans/zardozi-cloth.jpg'
-import silkSaree from '@/assets/images/hero/silk-saree.jpg'
-import brocade from '@/assets/images/textures/brocade-sari.jpg'
-import silkThread from '@/assets/images/textures/silk-thread.jpg'
-import sparkler from '@/assets/images/editorial/sparkler.jpg'
+import ganaviLogo from '@/assets/images/brand/ganavi-logo.webp'
+import ganaviEmblem from '@/assets/images/brand/ganavi-emblem.webp'
+import heroPhoto from '@/assets/images/editorial-v3/hero-couture.webp'
+import introPhoto from '@/assets/images/editorial-v3/introduction-embroidery.webp'
+import signaturePhoto from '@/assets/images/editorial-v3/collection-signature.webp'
+import bridalEditPhoto from '@/assets/images/editorial-v3/collection-bridal.webp'
+import pinterestEditPhoto from '@/assets/images/editorial-v3/collection-pinterest.webp'
+import expressEditPhoto from '@/assets/images/editorial-v3/collection-express.webp'
+import heritagePhoto from '@/assets/images/editorial-v3/collection-heritage.webp'
+import reimaginedPhoto from '@/assets/images/editorial-v3/collection-reimagined.webp'
+import everydayPhoto from '@/assets/images/editorial-v3/collection-everyday.webp'
+import bridalFeaturePhoto from '@/assets/images/editorial-v3/bridal-feature.webp'
+import referencePhoto from '@/assets/images/editorial-v3/inspiration-reference.webp'
+import clothPhoto from '@/assets/images/editorial-v3/craft-cloth.webp'
+import finishedPhoto from '@/assets/images/editorial-v3/inspiration-finished.webp'
+import archiveYokePhoto from '@/assets/images/editorial-v3/archive-yoke.webp'
+import archiveSleevePhoto from '@/assets/images/editorial-v3/archive-sleeve.webp'
+import archiveBackPhoto from '@/assets/images/editorial-v3/archive-back.webp'
+import archiveFieldPhoto from '@/assets/images/editorial-v3/archive-embroidery.webp'
+import artisansPhoto from '@/assets/images/editorial-v3/craft-hand.webp'
+import craftFinishingPhoto from '@/assets/images/editorial-v3/craft-finishing.webp'
+import expressPhoto from '@/assets/images/editorial-v2/express.jpg'
 
 export type SiteImage = {
   src: string
@@ -68,125 +71,141 @@ function plate(
 
 export const images = {
   hero: plate(
-    silkSaree,
-    'A woman in a purple and gold Banarasi silk saree, standing against a pale wall.',
-    'Homepage hero. Replace with a Ganavi garment or boutique photograph.',
-    'center 18%',
-    '58% center',
+    heroPhoto,
+    'Red silk saree portrait in a warmly lit heritage-inspired interior.',
+    'hero editorial reference; replace with approved Ganavi photography.',
+    'center 38%',
   ),
   intro: plate(
-    shawl,
-    'Red floral embroidery worked densely across a dark cashmere shawl.',
-    'Homepage introduction and Our Story. Craftsmanship close-up.',
+    introPhoto,
+    'Wine and gold embroidered blouse arranged on champagne fabric.',
+    'intro editorial reference; replace with approved Ganavi photography.',
+    'center 48%',
   ),
   signature: plate(
-    ghagra,
-    'An embroidered blouse and ghagra arranged on a museum form.',
-    'Ganavi Signature collection card.',
-    'center 12%',
+    signaturePhoto,
+    'Black sculptural neckline blouse with ornate multicolour metallic embroidery.',
+    'signature editorial reference; replace with approved Ganavi photography.',
+    'center 38%',
   ),
   bridalEdit: plate(
-    bridalDelhi,
-    'Red and gold wedding textiles from Delhi, seen as a close detail.',
-    'The Bridal Edit collection card.',
-    'center 82%',
-  ),
-  pinterestEdit: plate(
-    ahir,
-    'A geometric Ahir embroidery from Kutch in red, black and white.',
-    'The Pinterest Edit collection card.',
-  ),
-  expressEdit: plate(
-    silkThread,
-    'Skeins of fine silk thread in red, gold and green.',
-    'Ganavi Express collection card and Express page detail.',
-    '18% 55%',
-  ),
-  heritage: plate(
-    phulkari,
-    'A phulkari embroidery from Punjab, with gold and pink silk on khadi.',
-    'Threads of Heritage collection card, and Our Story handwork.',
-  ),
-  reimagined: plate(
-    assamSilk,
-    'An ivory and gold Assam silk saree laid out in full.',
-    'Ganavi Reimagined collection card.',
-  ),
-  everyday: plate(
-    varanasi,
-    'A Varanasi silk saree with a gold border, displayed on a form.',
-    'Everyday Muse collection card.',
-  ),
-  bridalFeature: plate(
-    lehenga,
-    'A woman wearing a sage and pink embroidered lehenga and blouse.',
-    'Homepage bridal feature and the Bridal page opening.',
-    'center 20%',
-  ),
-  reference: plate(
-    zardozi,
-    'A black and white study of zardozi metal embroidery.',
-    'Craftsmanship study. Inspiration and bridal detail.',
-  ),
-  cloth: plate(
-    brocade,
-    'A purple and gold brocade saree border.',
-    'Cloth texture. Contact page, Our Story, and collection galleries.',
-  ),
-  finished: plate(
-    sparkler,
-    'A woman in a pink silk saree at an evening celebration.',
-    'Editorial stand-in for a worn silk. Not a Ganavi client.',
+    bridalEditPhoto,
+    'Gold saree bridal portrait in a heritage-inspired setting.',
+    'bridalEdit editorial reference; replace with approved Ganavi photography.',
     'center 30%',
   ),
+  pinterestEdit: plate(
+    pinterestEditPhoto,
+    'Ivory embroidered blouse with a deep back neckline, seen in profile.',
+    'pinterestEdit editorial reference; replace with approved Ganavi photography.',
+    'center 36%',
+  ),
+  expressEdit: plate(
+    expressEditPhoto,
+    'Wine silk blouse with a gold border displayed on a dress form.',
+    'expressEdit editorial reference; replace with approved Ganavi photography.',
+    'center 48%',
+  ),
+  heritage: plate(
+    heritagePhoto,
+    'Rich red blouse with dense figurative and floral metallic embroidery.',
+    'heritage editorial reference; replace with approved Ganavi photography.',
+    'center 48%',
+  ),
+  reimagined: plate(
+    reimaginedPhoto,
+    'Contemporary red embroidered corset-style blouse with a traditional drape.',
+    'reimagined editorial reference; replace with approved Ganavi photography.',
+    'center 42%',
+  ),
+  everyday: plate(
+    everydayPhoto,
+    'Ivory saree and ornate blouse in a muted editorial portrait.',
+    'everyday editorial reference; replace with approved Ganavi photography.',
+    'center 38%',
+  ),
+  bridalFeature: plate(
+    bridalFeaturePhoto,
+    'Red bridal lehenga with elaborate embroidery in a sandstone courtyard.',
+    'bridalFeature editorial reference; replace with approved Ganavi photography.',
+    'center 35%',
+  ),
+  reference: plate(
+    referencePhoto,
+    'Fashion design sketch in progress beside embroidered textile samples.',
+    'reference editorial reference; replace with approved Ganavi photography.',
+    'center 48%',
+  ),
+  cloth: plate(
+    clothPhoto,
+    'Deep teal and wine textiles with ornate gold borders.',
+    'cloth editorial reference; replace with approved Ganavi photography.',
+    'center 50%',
+  ),
+  finished: plate(
+    finishedPhoto,
+    'Pink embroidered couture outfit styled beside heritage stone columns.',
+    'finished editorial reference; replace with approved Ganavi photography.',
+    'center 38%',
+  ),
   archiveYoke: plate(
-    gurjar,
-    'Sunlit Gurjar embroidery with dense floral stitching.',
-    'Design archive plate for GNV-001, the yoke study.',
+    archiveYokePhoto,
+    'Ivory embellished V-neck blouse displayed on a dress form.',
+    'archiveYoke editorial reference; replace with approved Ganavi photography.',
+    'center 40%',
   ),
   archiveSleeve: plate(
-    kanthaBengal,
-    'A white cloth sample with blue and red running-stitch flowers.',
-    'Design archive plate for GNV-002, the sleeve study.',
+    archiveSleevePhoto,
+    'Champagne beaded blouse with sheer embellished statement sleeves.',
+    'archiveSleeve editorial reference; replace with approved Ganavi photography.',
     'center 40%',
   ),
   archiveBack: plate(
-    kanthaAntique,
-    'An eighteenth-century kantha cloth with figures, animals and geometric panels.',
-    'Design archive plate for GNV-003, the back panel.',
-    'center 35%',
+    archiveBackPhoto,
+    'Wine blouse with gold floral embroidery and a large open back on a dress form.',
+    'archiveBack editorial reference; replace with approved Ganavi photography.',
+    'center 45%',
   ),
   archiveField: plate(
-    kanthaCover,
-    'A Bengali kantha with a red lotus medallion and a narrative border.',
-    'Design archive plate for GNV-004, the medallion field.',
+    archiveFieldPhoto,
+    'Red and gold blouse back with figurative embroidery on a mannequin.',
+    'archiveField editorial reference; replace with approved Ganavi photography.',
+    'center 50%',
   ),
   artisans: plate(
-    zardoziCloth,
-    'A hand stitching gold beads onto red silk.',
-    'Artisan and craftsmanship pages. Not a portrait of a named Ganavi artisan.',
-    '78% 55%',
+    artisansPhoto,
+    'Gloved hands working with gold thread on fabric stretched over a frame.',
+    'artisans editorial reference; replace with approved Ganavi photography.',
+    'center 50%',
+  ),
+  craftFinishing: plate(
+    craftFinishingPhoto,
+    'Wine blouse with dense gold floral embellishment on a mannequin.',
+    'Finishing editorial reference; replace with approved Ganavi photography.',
+    'center 43%',
   ),
   express: plate(
-    loom,
-    'Red and white silk warp on a Kanchipuram loom.',
-    'Homepage Express band and the Ganavi Express page.',
-    'center 45%',
+    expressPhoto,
+    'Tailoring workspace with hands pinning fabric.',
+    'express editorial reference; replace with approved Ganavi photography.',
+    'center 50%',
   ),
 } as const satisfies Record<string, SiteImage>
 
 /** Same catalog, under the name older components already use. */
 export const frames = images
 
-/**
- * PLACEHOLDER: drop the approved logo in src/assets/images/brand/,
- * import it above, and replace null. Do not invent a mark here.
- */
-export const brandLogo: SiteImage | null = null
+/** Approved Ganavi brand artwork supplied by the client. */
+export const brandLogo: SiteImage = {
+  src: ganaviLogo,
+  alt: 'Ganavi Boutique',
+  usage: 'Approved full brand identity',
+  placeholder: false,
+}
 
-/**
- * PLACEHOLDER: footer credit for the Wikimedia stand-ins.
- * Delete this sentence after every image above has placeholder: false.
- */
+/** Compact crop of the approved artwork; not a separate redesigned logo. */
+export const brandEmblem = ganaviEmblem
+
+/** Editorial reference photography; not Ganavi commissions or endorsements. */
 export const photoCredit =
-  'Ovinfotech, Kritzolina, Mohit0593, Fewword, Bundleofemotions, Anilbhardwajnoida, आर्या जोशी, தீப்தி செந்தில் and Notakeyboard567 (CC BY-SA); McKay Savage and Omer123hussain (CC BY); Hiart, Daderot and Framedtwinkles (CC0); an eighteenth-century kantha in the public domain. These stand-ins are here until Ganavi’s own photographs replace them.'
+  'User-supplied editorial references and one Pexels reference are for private design discussion only. Rights for the supplied images are unverified; do not publish them without clearance. These photographs do not depict Ganavi clients, artisans or completed commissions. Archive images illustrate visual mood, not the exact listed specifications. Original Ganavi photographs will replace these references before the public launch.'

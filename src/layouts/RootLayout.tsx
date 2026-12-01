@@ -23,6 +23,7 @@ export function RootLayout() {
         Skip to content
       </a>
       <SiteHeader />
+      <div className="atelier-preview-note">Design preview · Reference photography · Enquiries are not sent</div>
       <main id="content" tabIndex={-1} className="flex-1 outline-none">
         <AnimatePresence mode="wait">
           <PageTransition key={location.pathname}>{outlet}</PageTransition>

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { collections } from '@/data/collections.ts'
-import { photoCredit } from '@/data/images.ts'
+import creditsUrl from '@/assets/images/editorial/credits.json?url'
+import { brandLogo, photoCredit } from '@/data/images.ts'
 import { primaryNav } from '@/data/navigation.ts'
 import { site, whatsappHref } from '@/data/siteConfig.ts'
 import { paths } from '@/routes/paths.ts'
@@ -15,13 +16,22 @@ export function SiteFooter() {
   const whatsapp = whatsappHref('Hello GANAVI, I would like to enquire about a bespoke piece.')
 
   return (
-    <footer className="border-t border-espresso/10">
+    <footer className="atelier-footer border-t border-gold/40">
       <Container className="pt-16 pb-28 md:pt-24 md:pb-20">
+        <p className="atelier-kicker atelier-kicker-light mb-8">THE HOUSE OF GANAVI / EST. 2023</p>
         <div className="grid gap-14 md:grid-cols-12">
           <div className="md:col-span-4">
-            <p className="max-w-full font-display text-[2.6rem] leading-none tracking-[0.1em] text-espresso sm:text-6xl sm:tracking-[0.14em] md:text-7xl">
-              {site.name}
-            </p>
+            <Link to={paths.home} className="inline-block rounded-sm" aria-label={`${site.name}, home`}>
+              <img
+                src={brandLogo.src}
+                alt={brandLogo.alt}
+                width={1122}
+                height={1402}
+                loading="lazy"
+                decoding="async"
+                className="h-auto w-40 max-w-full rounded-sm border border-gold/60 sm:w-48"
+              />
+            </Link>
             <p className="mt-4 font-sans text-sm text-wine">{site.descriptor}</p>
             <p className="mt-6 max-w-xs font-sans text-base leading-relaxed text-espresso/75">
               {site.philosophy}
@@ -54,7 +64,7 @@ export function SiteFooter() {
           <div className="md:col-span-2">
             <p className="font-sans text-sm text-wine">Visit</p>
             <p className="mt-4 font-sans text-sm leading-relaxed text-espresso/80">
-              By appointment. Address to be confirmed.
+              {site.address || 'Address to be confirmed.'} {site.hours || 'Hours to be confirmed.'}
             </p>
             <ul className="mt-4 grid gap-2">
               <li>
@@ -74,7 +84,7 @@ export function SiteFooter() {
                   </a>
                 ) : (
                   <Link to={paths.enquiry} className={linkClass}>
-                    WhatsApp enquiry
+                    Consultation preview
                   </Link>
                 )}
               </li>
@@ -89,7 +99,7 @@ export function SiteFooter() {
                     Instagram
                   </a>
                 ) : (
-                  <span className="font-sans text-sm text-espresso/75">Instagram</span>
+                  <span className="font-sans text-sm text-espresso/75">Instagram · to be connected</span>
                 )}
               </li>
               {site.email ? (
@@ -110,13 +120,14 @@ export function SiteFooter() {
           <p className="mt-4 max-w-3xl font-sans text-xs leading-relaxed text-espresso/65">
             Photographs:{' '}
             <a
-              href="https://commons.wikimedia.org/"
+              href="https://www.pexels.com/license/"
               className="underline decoration-espresso/20 underline-offset-4 hover:text-wine"
             >
-              Wikimedia Commons
+              Pexels license (stock reference only)
             </a>
             {'. '}
-            {photoCredit}
+            {photoCredit}{' '}
+            <a href={creditsUrl} className="underline underline-offset-4">Image sources and rights status</a>.
           </p>
         </div>
       </Container>

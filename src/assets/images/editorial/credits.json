@@ -131,5 +131,309 @@
     "author": "McKay Savage",
     "license": "CC BY 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Silk_Sari_Weaving_at_Kanchipuram,_Tamil_Nadu.jpg"
+  },
+  {
+    "file": "editorial-v2/hero.jpg",
+    "role": "hero",
+    "source": "https://www.pexels.com/photo/elegant-indian-woman-in-green-saree-portrait-35212993/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/intro.jpg",
+    "role": "intro",
+    "source": "https://www.pexels.com/photo/intricate-details-of-traditional-indian-bridal-lehenga-33101418/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/signature.jpg",
+    "role": "signature",
+    "source": "https://www.pexels.com/photo/model-in-traditional-red-choli-blouse-and-jewelry-20790059/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/bridal-edit.jpg",
+    "role": "bridalEdit",
+    "source": "https://www.pexels.com/photo/exquisite-embroidered-indian-bridal-lehenga-37396069/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/pinterest-edit.jpg",
+    "role": "pinterestEdit",
+    "source": "https://www.pexels.com/photo/back-view-of-a-woman-wearing-a-blouse-with-a-pattern-20867570/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/express-edit.jpg",
+    "role": "expressEdit",
+    "source": "https://www.pexels.com/photo/person-putting-a-mark-on-a-fabric-7775459/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/heritage.jpg",
+    "role": "heritage",
+    "source": "https://www.pexels.com/photo/intricate-red-indian-textile-with-embroidery-37975932/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/reimagined.jpg",
+    "role": "reimagined",
+    "source": "https://www.pexels.com/photo/an-elegant-woman-in-a-red-and-purple-saree-9418955/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/everyday.jpg",
+    "role": "everyday",
+    "source": "https://www.pexels.com/photo/elegant-woman-in-sea-green-silk-saree-portrait-35108854/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/bridal-feature.jpg",
+    "role": "bridalFeature",
+    "source": "https://www.pexels.com/photo/elegant-indian-bride-in-traditional-attire-29336845/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/reference.jpg",
+    "role": "reference",
+    "source": "https://www.pexels.com/photo/exquisite-traditional-indian-bridal-attire-and-jewelry-32879257/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/cloth.jpg",
+    "role": "cloth",
+    "source": "https://www.pexels.com/photo/hands-on-red-sari-9317120/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/finished.jpg",
+    "role": "finished",
+    "source": "https://www.pexels.com/photo/elegant-woman-in-traditional-pink-silk-saree-35108809/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/archive-yoke.jpg",
+    "role": "archiveYoke",
+    "source": "https://www.pexels.com/photo/portrait-of-a-woman-in-traditional-indian-attire-35399684/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/archive-sleeve.jpg",
+    "role": "archiveSleeve",
+    "source": "https://www.pexels.com/photo/a-person-in-traditional-indian-clothing-14284142/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/archive-back.jpg",
+    "role": "archiveBack",
+    "source": "https://www.pexels.com/photo/traditional-indian-attire-with-back-view-of-woman-38995453/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/archive-field.jpg",
+    "role": "archiveField",
+    "source": "https://www.pexels.com/photo/traditional-indian-woman-in-red-saree-37358465/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/artisans.jpg",
+    "role": "artisans",
+    "source": "https://www.pexels.com/photo/intricate-hand-embroidery-on-fabric-hoop-35623927/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v2/express.jpg",
+    "role": "express",
+    "source": "https://www.pexels.com/photo/a-person-holding-a-fabric-7998224/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "note": "Temporary reference; not Ganavi work or an endorsement."
+  },
+  {
+    "file": "editorial-v3/hero-couture.webp",
+    "role": "Homepage hero",
+    "source": null,
+    "original": "Screenshots/5c05ccddbe92cd056736776ccf2a3f4d.jpg",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/introduction-embroidery.webp",
+    "role": "Introduction / Our Story",
+    "source": null,
+    "original": "Screenshots/a5253eda99ed1dbd5c7e6040be74657b.jpg",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/collection-signature.webp",
+    "role": "Ganavi Signature",
+    "source": null,
+    "original": "Screenshots/783a9a2886624a50fddeb73db367caa7.jpg",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/collection-bridal.webp",
+    "role": "The Bridal Edit",
+    "source": null,
+    "original": "Screenshots/8c85e3fbd88d9745f3f2ae88d22650b6.jpg",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/collection-pinterest.webp",
+    "role": "The Pinterest Edit",
+    "source": null,
+    "original": "Screenshots/9fd16ead44e7096b92e1021380373832.jpg",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/collection-express.webp",
+    "role": "Ganavi Express collection; garment reference, not speed evidence",
+    "source": null,
+    "original": "Screenshots/007ca00c7d350d2c51028b38980ce4af.jpg",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/collection-heritage.webp",
+    "role": "Threads of Heritage",
+    "source": null,
+    "original": "Screenshots/9a3f86cf83c71022fab2f1d39f2dfc8c.jpg",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/collection-reimagined.webp",
+    "role": "Ganavi Reimagined; silhouette inspiration only",
+    "source": null,
+    "original": "Screenshots/c4a574552087caf6016ec1487d97471c.jpg",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/collection-everyday.webp",
+    "role": "Everyday Muse",
+    "source": null,
+    "original": "Screenshots/fd23f3df08ff084e2b730bcba66d8915.jpg",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/bridal-feature.webp",
+    "role": "Bridal feature and page",
+    "source": null,
+    "original": "Screenshots/Screenshot 2026-12-01 121112.png",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/inspiration-reference.webp",
+    "role": "Pinterest to Reality — reference",
+    "source": null,
+    "original": "Screenshots/Screenshot 2026-12-01 121017.png",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/craft-cloth.webp",
+    "role": "Craft — cloth / inspiration cloth",
+    "source": null,
+    "original": "Screenshots/Screenshot 2026-12-01 120912.png",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/inspiration-finished.webp",
+    "role": "Pinterest to Reality — garment",
+    "source": null,
+    "original": "Screenshots/Screenshot 2026-12-01 121028.png",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/archive-yoke.webp",
+    "role": "Archive yoke study",
+    "source": null,
+    "original": "Screenshots/26a600f47daba88374d90f69681237d1.jpg",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/archive-sleeve.webp",
+    "role": "Archive sleeve study",
+    "source": null,
+    "original": "Screenshots/23dcbad78fae156b72c5f09e4a163059.jpg",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/archive-back.webp",
+    "role": "Archive back study",
+    "source": null,
+    "original": "Screenshots/534589ed3c55226608eb3d097d7f1701.jpg",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/archive-embroidery.webp",
+    "role": "Archive embroidery study",
+    "source": null,
+    "original": "Screenshots/d4b1fc122ab55ece6816f6b3fe379ad1.jpg",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/craft-hand.webp",
+    "role": "The Art of Ganavi — hand",
+    "source": null,
+    "original": "Screenshots/Screenshot 2026-12-01 120924.png",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
+  },
+  {
+    "file": "editorial-v3/craft-finishing.webp",
+    "role": "The Art of Ganavi — finishing",
+    "source": null,
+    "original": "Screenshots/Screenshot 2026-12-01 120935.png",
+    "license": "Unverified; private design reference only",
+    "note": "User-supplied image; not verified as Ganavi work. Do not publish without rights and permission."
   }
 ]

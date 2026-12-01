@@ -38,7 +38,7 @@ export function ContactPage() {
                 WhatsApp
               </SecondaryButton>
             ) : (
-              <SecondaryButton to={paths.enquiry}>WhatsApp enquiry</SecondaryButton>
+              <SecondaryButton to={paths.enquiry}>Prepare a design brief</SecondaryButton>
             )}
           </div>
         </div>

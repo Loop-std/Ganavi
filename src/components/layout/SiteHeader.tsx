@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { Menu } from 'lucide-react'
-import { brandLogo } from '@/data/images.ts'
+import { brandEmblem } from '@/data/images.ts'
 import { site } from '@/data/siteConfig.ts'
 import { paths } from '@/routes/paths.ts'
 import { Container } from '@/components/layout/Container.tsx'
@@ -23,8 +23,6 @@ export function SiteHeader() {
   }
 
   const open = menu.path === location.pathname && menu.open
-  const onHome = location.pathname === paths.home
-  const overlay = onHome && !menu.scrolled && !open
 
   useEffect(() => {
     const onScroll = () => {
@@ -41,32 +39,36 @@ export function SiteHeader() {
     <header
       className={cn(
         'sticky top-0 z-40 border-b transition-colors duration-300',
-        overlay ? 'border-transparent bg-ivory lg:bg-transparent' : 'border-espresso/10 bg-ivory',
+        menu.scrolled ? 'border-gold/40 bg-ivory shadow-sm' : 'border-gold/30 bg-ivory',
       )}
     >
-      <Container className="flex h-[4.5rem] items-center gap-6 lg:h-20">
+      <div className="atelier-masthead">BESPOKE INDIAN FASHION <span aria-hidden="true">✧</span> EST. 2023</div>
+      <Container className="flex h-[4.5rem] items-center gap-4 lg:h-20">
         <Link
           to={paths.home}
-          className="shrink-0 rounded-none"
+          className="flex shrink-0 items-center gap-2.5 rounded-none sm:gap-3"
           aria-label={`${site.name}, home`}
         >
-          {brandLogo ? (
-            <img src={brandLogo.src} alt={brandLogo.alt} className="h-10 w-auto" />
-          ) : (
-            <>
-              <span className="block font-display text-[1.65rem] leading-none tracking-[0.16em] whitespace-nowrap text-espresso">
-                {site.name}
-              </span>
-              <span className="mt-1 block font-sans text-[0.68rem] text-wine">{site.descriptor}</span>
-            </>
-          )}
+          <img
+            src={brandEmblem}
+            alt=""
+            width={440}
+            height={493}
+            className="h-12 w-auto shrink-0 rounded-sm border border-gold/50 object-contain lg:h-14"
+          />
+          <div className="atelier-wordmark">
+            <span className="block font-display text-[1.65rem] leading-none tracking-[0.17em] whitespace-nowrap text-wine sm:text-[2rem]">
+              {site.name}
+            </span>
+            <span className="mt-1 block font-sans text-[0.68rem] text-wine">{site.descriptor}</span>
+          </div>
         </Link>
 
         <DesktopNavigation className="hidden min-w-0 flex-1 xl:flex" />
 
         <div className="ml-auto flex items-center gap-3 xl:ml-0">
           <div className="hidden xl:block">
-            <PrimaryButton to={paths.enquiry}>Enquire</PrimaryButton>
+            <PrimaryButton to={paths.enquiry}>Consultation</PrimaryButton>
           </div>
           <button
             type="button"

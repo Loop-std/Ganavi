@@ -11,13 +11,14 @@ const bySlug = Object.fromEntries(collections.map((item) => [item.slug, item]))
 
 export function CollectionsSection() {
   return (
-    <section className="border-t border-espresso/10">
+    <section className="atelier-collections border-t border-gold/30">
       <Container className="py-20 md:py-28 lg:py-32">
         <Reveal>
+          <p className="atelier-kicker mb-5">THE COLLECTIONS / SEVEN EXPRESSIONS</p>
           <SectionHeading
             layout="split"
-            title="Explore collections."
-            description="Seven edits from the atelier. Each one is a way of beginning a garment, not a size waiting on a rail."
+            title="The wardrobe, reimagined."
+            description="Seven ways to make something uniquely yours. Explore the edits through editorial references while Ganavi's own portfolio is being prepared."
           />
           <div className="mt-14 grid grid-cols-1 gap-x-6 gap-y-14 md:grid-cols-12 lg:mt-20 lg:gap-y-20">
             <Tile slug="ganavi-signature" aspect="editorial" className="md:col-span-7" large />
@@ -56,7 +57,7 @@ function Tile({
         to={paths.collection(item.slug)}
         className="group block focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-wine"
       >
-        <div className="overflow-hidden">
+        <div className={cn('atelier-collection-image overflow-hidden', large && 'atelier-arch-secondary')}>
           <div className="motion-safe:transition-transform motion-safe:duration-700 motion-safe:ease-out motion-safe:group-hover:scale-[1.02]">
             <EditorialImage
               src={item.image}
@@ -67,6 +68,7 @@ function Tile({
             />
           </div>
         </div>
+        <p className="atelier-kicker mt-5">EDIT {String(collections.indexOf(item) + 1).padStart(2, '0')}</p>
         <h3
           className={cn(
             'mt-4 font-display leading-none font-medium text-espresso transition-colors duration-300 group-hover:text-wine',
@@ -79,7 +81,7 @@ function Tile({
           {item.excerpt}
         </p>
         <span className="mt-4 inline-flex min-h-11 items-center font-sans text-sm text-espresso underline decoration-espresso/30 underline-offset-[6px] transition-colors duration-300 group-hover:text-wine group-hover:decoration-wine">
-          Explore
+          Explore the edit <span aria-hidden="true" className="ml-2">↗</span>
         </span>
       </Link>
     </article>
